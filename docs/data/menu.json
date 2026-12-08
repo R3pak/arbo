@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T07:02-08:00",
+ "generated_at": "2026-12-07T19:46-08:00",
  "week_of": "2026-12-06",
  "source": "UC Davis Student Housing and Dining Services online menus",
  "pork_checked": true,
@@ -294,67 +294,6 @@
         "id": "6f76fe163a"
        },
        {
-        "name": "Sour Cream",
-        "description": "",
-        "serving": "100 g",
-        "serving_g": 100.0,
-        "calories": 200.0,
-        "fat": 20.0,
-        "carbs": 6.67,
-        "sugar": 3.33,
-        "protein": 3.33,
-        "allergens": [
-         "Dairy"
-        ],
-        "shared_fryer": false,
-        "tags": [
-         "halal",
-         "vegetarian"
-        ],
-        "zone": "Red",
-        "id": "f21823f0aa"
-       },
-       {
-        "name": "Pico De Gallo",
-        "description": "",
-        "serving": "100 g",
-        "serving_g": 100.0,
-        "calories": 21.0,
-        "fat": 0.19,
-        "carbs": 4.74,
-        "sugar": 0.0,
-        "protein": 0.89,
-        "allergens": [],
-        "shared_fryer": false,
-        "tags": [
-         "halal",
-         "vegan"
-        ],
-        "zone": "Red",
-        "id": "a429052fe6"
-       },
-       {
-        "name": "{I} Shredded Oaxaca Cheese 1LB",
-        "description": "",
-        "serving": "100 g",
-        "serving_g": 100.0,
-        "calories": 321.0,
-        "fat": 21.43,
-        "carbs": 7.14,
-        "sugar": 3.57,
-        "protein": 25.0,
-        "allergens": [
-         "Dairy"
-        ],
-        "shared_fryer": false,
-        "tags": [
-         "halal",
-         "vegetarian"
-        ],
-        "zone": "Red",
-        "id": "efc678075b"
-       },
-       {
         "name": "Minestrone",
         "description": "",
         "serving": "100 g",
@@ -395,8 +334,8 @@
         "id": "b26c9202ac"
        },
        {
-        "name": "Housemade Chicken Shawarma",
-        "description": "",
+        "name": "Chicken Shawarma",
+        "description": "Seasoned chicken with long grain rice, garlic naan, afghan salad and a lemon yogurt sauce.",
         "serving": "10.5 oz",
         "serving_g": 297.7,
         "calories": 397.06,
@@ -414,11 +353,11 @@
          "halal"
         ],
         "zone": "Yellow",
-        "id": "156dcfd4de"
+        "id": "65a6c4b38d"
        },
        {
         "name": "Falafel Plate",
-        "description": "",
+        "description": "Falafel with long grain rice, naan and afghan salad.",
         "serving": "8.91 oz",
         "serving_g": 252.6,
         "calories": 365.73,
@@ -491,26 +430,6 @@
         "id": "0848bff725"
        },
        {
-        "name": "Nikujaga",
-        "description": "Japanese dish of meat, potatoes, and onion stewed in sweetened soy sauce.",
-        "serving": "6.26 oz",
-        "serving_g": 177.5,
-        "calories": 195.29,
-        "fat": 5.5,
-        "carbs": 40.16,
-        "sugar": 10.19,
-        "protein": 13.11,
-        "allergens": [
-         "Alcohol",
-         "Soy",
-         "Wheat/Gluten"
-        ],
-        "shared_fryer": false,
-        "tags": [],
-        "zone": "Green",
-        "id": "10d5c7c18a"
-       },
-       {
         "name": "Baklava",
         "description": "",
         "serving": "2.96 oz",
@@ -531,103 +450,8 @@
          "halal",
          "vegetarian"
         ],
-        "zone": "Pink",
+        "zone": "Green",
         "id": "2dbc0f2a7a"
-       },
-       {
-        "name": "Cream Puffs",
-        "description": "",
-        "serving": "1.33 oz",
-        "serving_g": 37.7,
-        "calories": 135.74,
-        "fat": 10.56,
-        "carbs": 8.04,
-        "sugar": 4.52,
-        "protein": 2.01,
-        "allergens": [
-         "Dairy",
-         "Egg",
-         "Soy Lecithin",
-         "Wheat/Gluten"
-        ],
-        "shared_fryer": false,
-        "tags": [
-         "halal",
-         "vegetarian"
-        ],
-        "zone": "Pink",
-        "id": "4556012b8a"
-       },
-       {
-        "name": "Tiramisu",
-        "description": "",
-        "serving": "1.56 oz",
-        "serving_g": 44.2,
-        "calories": 141.85,
-        "fat": 7.09,
-        "carbs": 17.11,
-        "sugar": 13.35,
-        "protein": 1.67,
-        "allergens": [
-         "Alcohol",
-         "Dairy",
-         "Egg",
-         "Wheat/Gluten"
-        ],
-        "shared_fryer": false,
-        "tags": [
-         "vegetarian"
-        ],
-        "zone": "Pink",
-        "id": "c211886ddd"
-       },
-       {
-        "name": "Lemon Shortcake",
-        "description": "",
-        "serving": "3.85 oz",
-        "serving_g": 109.1,
-        "calories": 346.07,
-        "fat": 18.63,
-        "carbs": 41.26,
-        "sugar": 30.62,
-        "protein": 3.99,
-        "allergens": [
-         "Dairy",
-         "Egg",
-         "Soybean Oil",
-         "Wheat/Gluten"
-        ],
-        "shared_fryer": false,
-        "tags": [
-         "halal",
-         "vegetarian"
-        ],
-        "zone": "Pink",
-        "id": "ed5d16ebce"
-       },
-       {
-        "name": "Tuxedo Truffle Mousse Cake",
-        "description": "",
-        "serving": "3.85 oz",
-        "serving_g": 109.1,
-        "calories": 386.38,
-        "fat": 23.96,
-        "carbs": 38.6,
-        "sugar": 27.95,
-        "protein": 5.33,
-        "allergens": [
-         "Alcohol",
-         "Dairy",
-         "Egg",
-         "Soy Lecithin",
-         "Wheat/Gluten"
-        ],
-        "shared_fryer": false,
-        "tags": [
-         "vegetarian"
-        ],
-        "zone": "Pink",
-        "id": "9bade91489"
        },
        {
         "name": "Tres Leches Cake",
@@ -650,29 +474,8 @@
         "tags": [
          "vegetarian"
         ],
-        "zone": "Pink",
+        "zone": "Green",
         "id": "85137922b1"
-       },
-       {
-        "name": "Chia Pudding",
-        "description": "",
-        "serving": "100 g",
-        "serving_g": 100.0,
-        "calories": 150.0,
-        "fat": 8.0,
-        "carbs": 17.0,
-        "sugar": 12.0,
-        "protein": 2.0,
-        "allergens": [
-         "Alcohol",
-         "Tree Nuts"
-        ],
-        "shared_fryer": false,
-        "tags": [
-         "vegan"
-        ],
-        "zone": "Pink",
-        "id": "be104639ec"
        }
       ],
       "dinner": [
@@ -780,131 +583,8 @@
         "id": "08b99b4935"
        },
        {
-        "name": "Flour Tortillas",
-        "description": "",
-        "serving": "2.5 oz",
-        "serving_g": 70.9,
-        "calories": 219.0,
-        "fat": 7.29,
-        "carbs": 33.35,
-        "sugar": 0.0,
-        "protein": 5.21,
-        "allergens": [
-         "Soybean Oil",
-         "Wheat/Gluten"
-        ],
-        "shared_fryer": false,
-        "tags": [
-         "halal",
-         "vegan"
-        ],
-        "zone": "Red",
-        "id": "6f76fe163a"
-       },
-       {
-        "name": "Sour Cream",
-        "description": "",
-        "serving": "100 g",
-        "serving_g": 100.0,
-        "calories": 200.0,
-        "fat": 20.0,
-        "carbs": 6.67,
-        "sugar": 3.33,
-        "protein": 3.33,
-        "allergens": [
-         "Dairy"
-        ],
-        "shared_fryer": false,
-        "tags": [
-         "halal",
-         "vegetarian"
-        ],
-        "zone": "Red",
-        "id": "f21823f0aa"
-       },
-       {
-        "name": "Pico De Gallo",
-        "description": "",
-        "serving": "100 g",
-        "serving_g": 100.0,
-        "calories": 21.0,
-        "fat": 0.19,
-        "carbs": 4.74,
-        "sugar": 0.0,
-        "protein": 0.89,
-        "allergens": [],
-        "shared_fryer": false,
-        "tags": [
-         "halal",
-         "vegan"
-        ],
-        "zone": "Red",
-        "id": "a429052fe6"
-       },
-       {
-        "name": "{I} Shredded Oaxaca Cheese 1LB",
-        "description": "",
-        "serving": "100 g",
-        "serving_g": 100.0,
-        "calories": 321.0,
-        "fat": 21.43,
-        "carbs": 7.14,
-        "sugar": 3.57,
-        "protein": 25.0,
-        "allergens": [
-         "Dairy"
-        ],
-        "shared_fryer": false,
-        "tags": [
-         "halal",
-         "vegetarian"
-        ],
-        "zone": "Red",
-        "id": "efc678075b"
-       },
-       {
-        "name": "Minestrone",
-        "description": "",
-        "serving": "100 g",
-        "serving_g": 100.0,
-        "calories": 37.0,
-        "fat": 0.41,
-        "carbs": 8.16,
-        "sugar": 2.45,
-        "protein": 1.63,
-        "allergens": [
-         "Wheat/Gluten"
-        ],
-        "shared_fryer": false,
-        "tags": [
-         "halal",
-         "vegan"
-        ],
-        "zone": "Red",
-        "id": "f13ba3219f"
-       },
-       {
-        "name": "Masala Cauliflower Soup",
-        "description": "",
-        "serving": "100 g",
-        "serving_g": 100.0,
-        "calories": 66.0,
-        "fat": 2.64,
-        "carbs": 9.69,
-        "sugar": 1.76,
-        "protein": 1.32,
-        "allergens": [],
-        "shared_fryer": false,
-        "tags": [
-         "halal",
-         "vegan"
-        ],
-        "zone": "Red",
-        "id": "b26c9202ac"
-       },
-       {
-        "name": "Housemade Chicken Shawarma",
-        "description": "",
+        "name": "Chicken Shawarma Plate",
+        "description": "Seasoned chicken with basmati rice, garlic naan, afghan salad and a lemon yogurt sauce.",
         "serving": "10.5 oz",
         "serving_g": 297.7,
         "calories": 397.06,
@@ -922,11 +602,11 @@
          "halal"
         ],
         "zone": "Yellow",
-        "id": "156dcfd4de"
+        "id": "c6cc631d41"
        },
        {
         "name": "Falafel Plate",
-        "description": "",
+        "description": "Falafel with basmati rice, naan and afghan salad.",
         "serving": "8.91 oz",
         "serving_g": 252.6,
         "calories": 365.73,
@@ -944,25 +624,6 @@
         ],
         "zone": "Yellow",
         "id": "887761e3b2"
-       },
-       {
-        "name": "Locally Grown Basmati Rice",
-        "description": "Locally Grown Steamed Basmati Rice",
-        "serving": "4.09 oz",
-        "serving_g": 115.9,
-        "calories": 206.92,
-        "fat": 0.37,
-        "carbs": 45.34,
-        "sugar": 0.07,
-        "protein": 4.05,
-        "allergens": [],
-        "shared_fryer": false,
-        "tags": [
-         "halal",
-         "vegan"
-        ],
-        "zone": "Yellow",
-        "id": "f7556900e3"
        },
        {
         "name": "Stegt Flæsk",
@@ -1005,6 +666,25 @@
         "id": "134aa40ddc"
        },
        {
+        "name": "Locally Grown Jasmine Rice",
+        "description": "",
+        "serving": "2.92 oz",
+        "serving_g": 82.8,
+        "calories": 147.73,
+        "fat": 0.26,
+        "carbs": 32.37,
+        "sugar": 0.05,
+        "protein": 2.89,
+        "allergens": [],
+        "shared_fryer": false,
+        "tags": [
+         "halal",
+         "vegan"
+        ],
+        "zone": "Green",
+        "id": "7daf463a74"
+       },
+       {
         "name": "Baklava",
         "description": "",
         "serving": "2.96 oz",
@@ -1025,148 +705,8 @@
          "halal",
          "vegetarian"
         ],
-        "zone": "Pink",
+        "zone": "Green",
         "id": "2dbc0f2a7a"
-       },
-       {
-        "name": "Cream Puffs",
-        "description": "",
-        "serving": "1.33 oz",
-        "serving_g": 37.7,
-        "calories": 135.74,
-        "fat": 10.56,
-        "carbs": 8.04,
-        "sugar": 4.52,
-        "protein": 2.01,
-        "allergens": [
-         "Dairy",
-         "Egg",
-         "Soy Lecithin",
-         "Wheat/Gluten"
-        ],
-        "shared_fryer": false,
-        "tags": [
-         "halal",
-         "vegetarian"
-        ],
-        "zone": "Pink",
-        "id": "4556012b8a"
-       },
-       {
-        "name": "Tiramisu",
-        "description": "",
-        "serving": "1.56 oz",
-        "serving_g": 44.2,
-        "calories": 141.85,
-        "fat": 7.09,
-        "carbs": 17.11,
-        "sugar": 13.35,
-        "protein": 1.67,
-        "allergens": [
-         "Alcohol",
-         "Dairy",
-         "Egg",
-         "Wheat/Gluten"
-        ],
-        "shared_fryer": false,
-        "tags": [
-         "vegetarian"
-        ],
-        "zone": "Pink",
-        "id": "c211886ddd"
-       },
-       {
-        "name": "Lemon Shortcake",
-        "description": "",
-        "serving": "3.85 oz",
-        "serving_g": 109.1,
-        "calories": 346.07,
-        "fat": 18.63,
-        "carbs": 41.26,
-        "sugar": 30.62,
-        "protein": 3.99,
-        "allergens": [
-         "Dairy",
-         "Egg",
-         "Soybean Oil",
-         "Wheat/Gluten"
-        ],
-        "shared_fryer": false,
-        "tags": [
-         "halal",
-         "vegetarian"
-        ],
-        "zone": "Pink",
-        "id": "ed5d16ebce"
-       },
-       {
-        "name": "Tuxedo Truffle Mousse Cake",
-        "description": "",
-        "serving": "3.85 oz",
-        "serving_g": 109.1,
-        "calories": 386.38,
-        "fat": 23.96,
-        "carbs": 38.6,
-        "sugar": 27.95,
-        "protein": 5.33,
-        "allergens": [
-         "Alcohol",
-         "Dairy",
-         "Egg",
-         "Soy Lecithin",
-         "Wheat/Gluten"
-        ],
-        "shared_fryer": false,
-        "tags": [
-         "vegetarian"
-        ],
-        "zone": "Pink",
-        "id": "9bade91489"
-       },
-       {
-        "name": "Tres Leches Cake",
-        "description": "Tres Leches Cake.",
-        "serving": "1.83 oz",
-        "serving_g": 51.9,
-        "calories": 143.19,
-        "fat": 6.65,
-        "carbs": 16.96,
-        "sugar": 9.98,
-        "protein": 3.33,
-        "allergens": [
-         "Alcohol",
-         "Dairy",
-         "Egg",
-         "Soy Lecithin",
-         "Wheat/Gluten"
-        ],
-        "shared_fryer": false,
-        "tags": [
-         "vegetarian"
-        ],
-        "zone": "Pink",
-        "id": "85137922b1"
-       },
-       {
-        "name": "Chia Pudding",
-        "description": "",
-        "serving": "100 g",
-        "serving_g": 100.0,
-        "calories": 150.0,
-        "fat": 8.0,
-        "carbs": 17.0,
-        "sugar": 12.0,
-        "protein": 2.0,
-        "allergens": [
-         "Alcohol",
-         "Tree Nuts"
-        ],
-        "shared_fryer": false,
-        "tags": [
-         "vegan"
-        ],
-        "zone": "Pink",
-        "id": "be104639ec"
        }
       ]
      }
@@ -5048,140 +4588,6 @@
         "id": "e2d8933521"
        },
        {
-        "name": "Build Your Own Omelette",
-        "description": "Eggs with Assorted Meats, Assorted Vegetables, Cheese, Salsas, and Vegan Options.",
-        "serving": "100 g",
-        "serving_g": 100.0,
-        "calories": 97.74,
-        "fat": 5.93,
-        "carbs": 5.36,
-        "sugar": 2.81,
-        "protein": 6.61,
-        "allergens": [
-         "Dairy",
-         "Egg",
-         "Soy",
-         "Soybean Oil",
-         "Vinegar"
-        ],
-        "shared_fryer": false,
-        "tags": [],
-        "pork": "options",
-        "zone": "Yellow",
-        "id": "1bc9ab40da"
-       },
-       {
-        "name": "Build Your Own Veggie Omelette",
-        "description": "Assorted Vegan Options, Assorted Vegetables, Cheese, Salsas",
-        "serving": "100 g",
-        "serving_g": 100.0,
-        "calories": 49.87,
-        "fat": 2.48,
-        "carbs": 5.66,
-        "sugar": 3.16,
-        "protein": 2.13,
-        "allergens": [
-         "Dairy",
-         "Soy",
-         "Soy Lecithin",
-         "Soybean Oil",
-         "Vinegar",
-         "Wheat/Gluten"
-        ],
-        "shared_fryer": false,
-        "tags": [
-         "halal",
-         "vegetarian"
-        ],
-        "zone": "Yellow",
-        "id": "257d202559"
-       },
-       {
-        "name": "Fried Eggs to Order",
-        "description": "Egg fried to your request. *Consuming raw or undercooked meats, poultry, seafood, shellfish, or eggs may increase your risk of foodborne illness, especially if you have certain medical conditions.",
-        "serving": "2.47 oz",
-        "serving_g": 70.0,
-        "calories": 196.04,
-        "fat": 18.8,
-        "carbs": 0.41,
-        "sugar": 0.21,
-        "protein": 7.11,
-        "allergens": [
-         "Egg"
-        ],
-        "shared_fryer": false,
-        "tags": [
-         "halal",
-         "vegetarian"
-        ],
-        "zone": "Yellow",
-        "id": "0feef75ef0"
-       },
-       {
-        "name": "Scrambled Egg Whites",
-        "description": "Light and fluffy egg whites with a variety of available toppings.",
-        "serving": "4.25 oz",
-        "serving_g": 120.5,
-        "calories": 121.32,
-        "fat": 7.0,
-        "carbs": 0.0,
-        "sugar": 0.0,
-        "protein": 12.34,
-        "allergens": [
-         "Egg"
-        ],
-        "shared_fryer": false,
-        "tags": [
-         "halal",
-         "vegetarian"
-        ],
-        "zone": "Yellow",
-        "id": "f8bc2ad666"
-       },
-       {
-        "name": "Scrambled Tofu",
-        "description": "Scrambled Locally made Organic Hodo Tofu cooked with onions, bell peppers and soy sauce.",
-        "serving": "3 oz",
-        "serving_g": 85.0,
-        "calories": 130.84,
-        "fat": 8.14,
-        "carbs": 4.2,
-        "sugar": 0.75,
-        "protein": 12.93,
-        "allergens": [
-         "Soy",
-         "Wheat/Gluten"
-        ],
-        "shared_fryer": false,
-        "tags": [
-         "halal",
-         "vegan"
-        ],
-        "zone": "Yellow",
-        "id": "6d122a4e0f"
-       },
-       {
-        "name": "Just Egg - Plant Based",
-        "description": "Plant based scrambled egg",
-        "serving": "3.17 oz",
-        "serving_g": 89.9,
-        "calories": 136.6,
-        "fat": 9.77,
-        "carbs": 1.95,
-        "sugar": 0.0,
-        "protein": 9.77,
-        "allergens": [
-         "Soy Lecithin"
-        ],
-        "shared_fryer": false,
-        "tags": [
-         "halal",
-         "vegan"
-        ],
-        "zone": "Yellow",
-        "id": "69f2b07181"
-       },
-       {
         "name": "Overnight Oats",
         "description": "Overnight Oats house-made with Greek yogurt, coconut and soy milk.",
         "serving": "1.07 oz",
@@ -5528,19 +4934,17 @@
       ],
       "lunch": [
        {
-        "name": "Grass-Fed Cheeseburger",
-        "description": "Grass-fed beef patty, grilled and served on a sesame bun with melted American cheese.",
-        "serving": "6.41 oz",
-        "serving_g": 181.7,
-        "calories": 487.81,
-        "fat": 30.46,
-        "carbs": 25.33,
-        "sugar": 3.78,
-        "protein": 27.09,
+        "name": "Pepperoni Pizza",
+        "description": "Pizza topped with pepperoni, Mozzarella, and Parmesan cheese.",
+        "serving": "3.33 oz",
+        "serving_g": 94.4,
+        "calories": 220.88,
+        "fat": 8.06,
+        "carbs": 28.1,
+        "sugar": 1.25,
+        "protein": 9.3,
         "allergens": [
          "Dairy",
-         "Sesame",
-         "Soy Lecithin",
          "Soybean Oil",
          "Wheat/Gluten"
         ],
@@ -5548,120 +4952,8 @@
         "tags": [
          "halal"
         ],
-        "zone": "Red",
-        "id": "bd5e4187d0"
-       },
-       {
-        "name": "Curry Chips",
-        "description": "England-inspired fries with Chinese-style curry sauce, pickled spicy peppers and cilantro microgreens",
-        "serving": "10.29 oz",
-        "serving_g": 291.7,
-        "calories": 447.08,
-        "fat": 27.65,
-        "carbs": 45.62,
-        "sugar": 7.26,
-        "protein": 3.79,
-        "allergens": [
-         "Soy",
-         "Soybean Oil",
-         "Vinegar",
-         "Wheat/Gluten"
-        ],
-        "shared_fryer": true,
-        "tags": [
-         "halal",
-         "vegan"
-        ],
-        "zone": "Red",
-        "id": "08038d203b"
-       },
-       {
-        "name": "Shoestring Potatoes",
-        "description": "Crispy thin-cut potato fries.",
-        "serving": "4 oz",
-        "serving_g": 113.4,
-        "calories": 286.08,
-        "fat": 17.41,
-        "carbs": 31.06,
-        "sugar": 0.01,
-        "protein": 2.7,
-        "allergens": [
-         "Soybean Oil"
-        ],
-        "shared_fryer": true,
-        "tags": [
-         "halal",
-         "vegan"
-        ],
-        "zone": "Red",
-        "id": "6e0f1222b6"
-       },
-       {
-        "name": "Jalapeño Poppers",
-        "description": "Deep fried Cream cheese filled jalapenos",
-        "serving": "5.71 oz",
-        "serving_g": 161.9,
-        "calories": 256.35,
-        "fat": 9.5,
-        "carbs": 36.94,
-        "sugar": 2.31,
-        "protein": 9.23,
-        "allergens": [
-         "Dairy",
-         "Wheat/Gluten"
-        ],
-        "shared_fryer": true,
-        "tags": [
-         "vegetarian"
-        ],
-        "zone": "Red",
-        "id": "704b7a9db9"
-       },
-       {
-        "name": "Shrimp Poke",
-        "description": "Shrimp marinated in a creamy cilantro sauce and tossed with Furikake seasoning, red onion, rice crackers, and seaweed salad",
-        "serving": "6.47 oz",
-        "serving_g": 183.4,
-        "calories": 407.75,
-        "fat": 33.27,
-        "carbs": 2.37,
-        "sugar": 1.52,
-        "protein": 23.31,
-        "allergens": [
-         "Alcohol",
-         "Sesame",
-         "Shellfish",
-         "Soy",
-         "Soybean Oil",
-         "Vinegar",
-         "Wheat/Gluten"
-        ],
-        "shared_fryer": false,
-        "tags": [],
         "zone": "Yellow",
-        "id": "90343322a8"
-       },
-       {
-        "name": "Sausage and Onion Pizza",
-        "description": "Fresh pizza topped with cheese, sausage, and onion.",
-        "serving": "3.68 oz",
-        "serving_g": 104.3,
-        "calories": 226.98,
-        "fat": 8.51,
-        "carbs": 28.81,
-        "sugar": 1.77,
-        "protein": 9.24,
-        "allergens": [
-         "Alcohol",
-         "Dairy",
-         "Soybean Oil",
-         "Wheat/Gluten"
-        ],
-        "shared_fryer": false,
-        "tags": [],
-        "pork": "yes",
-        "zone": "Yellow",
-        "id": "0d806334b7"
+        "id": "2812e68ce6"
        },
        {
         "name": "Cheese Pizza",
@@ -5688,7 +4980,7 @@
        },
        {
         "name": "BYO Mongolian BBQ",
-        "description": "Lo Mein Noodles with fresh toppings including: Garlic, Ginger, Chicken, Tofu, Green Cabbage, Carrots, Peppers, Onions, Celery, Broccoli, and Chicken. ***If you would like your dish cooked on a separate sauté pan, please ask!",
+        "description": "Lo Mein Noodles with fresh toppings including: Chicken, Plant Forward Beef, Tofu and assorted vegetables . ***If you would like your dish cooked on a separate sauté pan, please ask!",
         "serving": "100 g",
         "serving_g": 100.0,
         "calories": 105.24,
@@ -6223,26 +5515,48 @@
         "id": "7bd6892ce6"
        },
        {
-        "name": "Sausage and Onion Pizza",
-        "description": "Fresh pizza topped with cheese, sausage, and onion.",
-        "serving": "3.68 oz",
-        "serving_g": 104.3,
-        "calories": 226.98,
-        "fat": 8.51,
-        "carbs": 28.81,
-        "sugar": 1.77,
-        "protein": 9.24,
+        "name": "Linguini Alle Vongole",
+        "description": "Linguini in a cream sauce and clams",
+        "serving": "10.08 oz",
+        "serving_g": 285.8,
+        "calories": 429.64,
+        "fat": 21.38,
+        "carbs": 49.72,
+        "sugar": 2.26,
+        "protein": 12.69,
         "allergens": [
          "Alcohol",
          "Dairy",
+         "Shellfish",
          "Soybean Oil",
          "Wheat/Gluten"
         ],
         "shared_fryer": false,
         "tags": [],
-        "pork": "yes",
         "zone": "Yellow",
-        "id": "0d806334b7"
+        "id": "7bd6892ce6"
+       },
+       {
+        "name": "Pepperoni Pizza",
+        "description": "Pizza topped with pepperoni, Mozzarella, and Parmesan cheese.",
+        "serving": "3.33 oz",
+        "serving_g": 94.4,
+        "calories": 220.88,
+        "fat": 8.06,
+        "carbs": 28.1,
+        "sugar": 1.25,
+        "protein": 9.3,
+        "allergens": [
+         "Dairy",
+         "Soybean Oil",
+         "Wheat/Gluten"
+        ],
+        "shared_fryer": false,
+        "tags": [
+         "halal"
+        ],
+        "zone": "Yellow",
+        "id": "2812e68ce6"
        },
        {
         "name": "Cheese Pizza",
@@ -6269,7 +5583,7 @@
        },
        {
         "name": "Build Your Own Totchos!",
-        "description": "",
+        "description": "Tater tots covered in Nacho Cheese with your choice of toppings!! Vegan Nacho Cheese available upon request!",
         "serving": "100 g",
         "serving_g": 100.0,
         "calories": 128.78,
@@ -6398,54 +5712,6 @@
         ],
         "zone": "Green",
         "id": "b26c9202ac"
-       },
-       {
-        "name": "Smoked Cheddar & Bacon Potato Salad",
-        "description": "",
-        "serving": "100 g",
-        "serving_g": 100.0,
-        "calories": 207.0,
-        "fat": 15.71,
-        "carbs": 12.86,
-        "sugar": 1.43,
-        "protein": 0.0,
-        "allergens": [
-         "Dairy",
-         "Egg",
-         "Soy",
-         "Soybean Oil",
-         "Vinegar"
-        ],
-        "shared_fryer": false,
-        "tags": [],
-        "pork": "yes",
-        "zone": "Green",
-        "id": "e042c760da"
-       },
-       {
-        "name": "Italian Feta Pasta Salad",
-        "description": "",
-        "serving": "100 g",
-        "serving_g": 100.0,
-        "calories": 164.0,
-        "fat": 9.29,
-        "carbs": 13.57,
-        "sugar": 1.43,
-        "protein": 6.43,
-        "allergens": [
-         "Dairy",
-         "Soy",
-         "Soybean Oil",
-         "Vinegar",
-         "Wheat/Gluten"
-        ],
-        "shared_fryer": false,
-        "tags": [
-         "halal",
-         "vegetarian"
-        ],
-        "zone": "Green",
-        "id": "0ca2f31514"
        },
        {
         "name": "Carne Asada Beef Street Taco",
@@ -13755,32 +13021,33 @@
         "id": "4c08fd237c"
        },
        {
-        "name": "Pork Sausage Patties",
-        "description": "Freshly-baked pork sausage patty.",
-        "serving": "1.5 oz",
-        "serving_g": 42.5,
-        "calories": 182.24,
-        "fat": 17.21,
-        "carbs": 1.0,
-        "sugar": 0.0,
-        "protein": 5.06,
-        "allergens": [],
+        "name": "Chicken Apple Breakfast Sausage",
+        "description": "Chicken and apple sausage",
+        "serving": "2 oz",
+        "serving_g": 56.7,
+        "calories": 91.29,
+        "fat": 4.56,
+        "carbs": 3.04,
+        "sugar": 2.02,
+        "protein": 8.1,
+        "allergens": [
+         "Dairy"
+        ],
         "shared_fryer": false,
         "tags": [],
-        "pork": "yes",
         "zone": "Blue",
-        "id": "a9869c51e3"
+        "id": "cd01e08438"
        },
        {
-        "name": "Diced Hash Browns",
-        "description": "Crispy hash brown potatoes.",
+        "name": "Fried Tater Tots",
+        "description": "Crispy, deep fried tater tots",
         "serving": "4 oz",
         "serving_g": 113.4,
-        "calories": 259.58,
-        "fat": 16.07,
-        "carbs": 25.74,
-        "sugar": 0.02,
-        "protein": 2.71,
+        "calories": 312.64,
+        "fat": 23.48,
+        "carbs": 25.65,
+        "sugar": 0.0,
+        "protein": 2.7,
         "allergens": [
          "Soybean Oil"
         ],
@@ -13790,7 +13057,7 @@
          "vegan"
         ],
         "zone": "Blue",
-        "id": "e2d8933521"
+        "id": "080a210058"
        },
        {
         "name": "Breakfast Egg Sandwich",
@@ -14311,27 +13578,6 @@
         "id": "6e0f1222b6"
        },
        {
-        "name": "Jalapeño Poppers",
-        "description": "Deep fried Cream cheese filled jalapenos",
-        "serving": "5.71 oz",
-        "serving_g": 161.9,
-        "calories": 256.35,
-        "fat": 9.5,
-        "carbs": 36.94,
-        "sugar": 2.31,
-        "protein": 9.23,
-        "allergens": [
-         "Dairy",
-         "Wheat/Gluten"
-        ],
-        "shared_fryer": true,
-        "tags": [
-         "vegetarian"
-        ],
-        "zone": "Red",
-        "id": "704b7a9db9"
-       },
-       {
         "name": "Baked Ziti",
         "description": "Baked ziti pasta with ground beef, Marinara Bolognese Sauce, cheese, topped with bread crumbs",
         "serving": "7 oz",
@@ -14400,7 +13646,7 @@
        },
        {
         "name": "Build Your Own Chicken Wings Plate",
-        "description": "",
+        "description": "Choices of Ranch, Blue Cheese Dressing, Honey Mustard, Buffalo Sauce, BBQ Sauce, & Celery Sticks",
         "serving": "100 g",
         "serving_g": 100.0,
         "calories": 350.32,
@@ -14442,27 +13688,6 @@
         ],
         "zone": "Blue",
         "id": "16ae39084f"
-       },
-       {
-        "name": "Grilled Garlic Naan",
-        "description": "",
-        "serving": "2.75 oz",
-        "serving_g": 78.0,
-        "calories": 199.58,
-        "fat": 3.5,
-        "carbs": 36.98,
-        "sugar": 2.5,
-        "protein": 5.5,
-        "allergens": [
-         "Wheat/Gluten"
-        ],
-        "shared_fryer": false,
-        "tags": [
-         "halal",
-         "vegan"
-        ],
-        "zone": "Blue",
-        "id": "822eb5342e"
        },
        {
         "name": "Salad Bar",
@@ -14557,52 +13782,28 @@
         "id": "1468908118"
        },
        {
-        "name": "Smoked Cheddar & Bacon Potato Salad",
+        "name": "Jalapeño Popper Pasta Salad",
         "description": "",
         "serving": "100 g",
         "serving_g": 100.0,
-        "calories": 207.0,
-        "fat": 15.71,
-        "carbs": 12.86,
-        "sugar": 1.43,
-        "protein": 0.0,
+        "calories": 386.0,
+        "fat": 32.86,
+        "carbs": 17.86,
+        "sugar": 0.71,
+        "protein": 5.0,
         "allergens": [
          "Dairy",
          "Egg",
-         "Soy",
-         "Soybean Oil",
-         "Vinegar"
-        ],
-        "shared_fryer": false,
-        "tags": [],
-        "pork": "yes",
-        "zone": "Green",
-        "id": "e042c760da"
-       },
-       {
-        "name": "Italian Feta Pasta Salad",
-        "description": "",
-        "serving": "100 g",
-        "serving_g": 100.0,
-        "calories": 164.0,
-        "fat": 9.29,
-        "carbs": 13.57,
-        "sugar": 1.43,
-        "protein": 6.43,
-        "allergens": [
-         "Dairy",
          "Soy",
          "Soybean Oil",
          "Vinegar",
          "Wheat/Gluten"
         ],
         "shared_fryer": false,
-        "tags": [
-         "halal",
-         "vegetarian"
-        ],
+        "tags": [],
+        "pork": "yes",
         "zone": "Green",
-        "id": "0ca2f31514"
+        "id": "1127867730"
        },
        {
         "name": "Minestrone",
@@ -14664,15 +13865,15 @@
         "id": "806966c38a"
        },
        {
-        "name": "Grilled Broccolini",
-        "description": "",
-        "serving": "2.21 oz",
-        "serving_g": 62.7,
-        "calories": 67.16,
-        "fat": 5.81,
-        "carbs": 3.77,
-        "sugar": 0.96,
-        "protein": 1.6,
+        "name": "Roasted Broccoli",
+        "description": "Broccoli lightly seasoned and roasted",
+        "serving": "3.2 oz",
+        "serving_g": 90.7,
+        "calories": 66.58,
+        "fat": 4.54,
+        "carbs": 6.02,
+        "sugar": 1.54,
+        "protein": 2.56,
         "allergens": [],
         "shared_fryer": false,
         "tags": [
@@ -14680,7 +13881,7 @@
          "vegan"
         ],
         "zone": "Purple",
-        "id": "d847afe1c5"
+        "id": "5df2a5c25b"
        },
        {
         "name": "Baked Beans",
@@ -14937,7 +14138,7 @@
        },
        {
         "name": "Wild Mushroom Ravioli with Garlic Alfredo",
-        "description": "Wild mushroom ravioli tossed in our house alfredo sauce with fresh chives and Parmesan cheese.",
+        "description": "Wild mushroom ravioli tossed in our house alfredo sauce with Parsley and Parmesan cheese.",
         "serving": "8.84 oz",
         "serving_g": 250.6,
         "calories": 426.71,
@@ -14956,6 +14157,28 @@
         "tags": [],
         "zone": "Yellow",
         "id": "ac67d27509"
+       },
+       {
+        "name": "Breadsticks",
+        "description": "",
+        "serving": "1.56 oz",
+        "serving_g": 44.2,
+        "calories": 110.56,
+        "fat": 0.92,
+        "carbs": 23.03,
+        "sugar": 0.0,
+        "protein": 3.68,
+        "allergens": [
+         "Soybean Oil",
+         "Wheat/Gluten"
+        ],
+        "shared_fryer": false,
+        "tags": [
+         "halal",
+         "vegan"
+        ],
+        "zone": "Yellow",
+        "id": "44dd292acd"
        },
        {
         "name": "Combo Pizza",
@@ -15004,7 +14227,7 @@
        },
        {
         "name": "Quesabirria Tacos",
-        "description": "Mexican Style street tacos featuring Beef cooked in a rich and spicy broth served with Rice and Beans.",
+        "description": "Mexican Style street tacos featuring Beef cooked in a rich and spicy broth.",
         "serving": "11.75 oz",
         "serving_g": 333.1,
         "calories": 546.86,
@@ -15041,6 +14264,49 @@
         ],
         "zone": "Blue",
         "id": "b643728b5e"
+       },
+       {
+        "name": "Szechuan Tofu",
+        "description": "Tofu in a spicy Szechuan sauce with vegetables served over sticky rice",
+        "serving": "7.95 oz",
+        "serving_g": 225.4,
+        "calories": 434.19,
+        "fat": 20.49,
+        "carbs": 180.39,
+        "sugar": 13.91,
+        "protein": 15.35,
+        "allergens": [
+         "Alcohol",
+         "Sesame",
+         "Soy",
+         "Vinegar",
+         "Wheat/Gluten"
+        ],
+        "shared_fryer": false,
+        "tags": [
+         "vegan"
+        ],
+        "zone": "Blue",
+        "id": "77c17462e4"
+       },
+       {
+        "name": "Locally Grown Sticky Rice",
+        "description": "",
+        "serving": "3.62 oz",
+        "serving_g": 102.6,
+        "calories": 199.24,
+        "fat": 0.32,
+        "carbs": 43.91,
+        "sugar": 0.0,
+        "protein": 3.66,
+        "allergens": [],
+        "shared_fryer": false,
+        "tags": [
+         "halal",
+         "vegan"
+        ],
+        "zone": "Blue",
+        "id": "9facff30d6"
        },
        {
         "name": "Szechuan Tofu",
@@ -15303,8 +14569,8 @@
         "id": "1cf085debf"
        },
        {
-        "name": "Braised Collard Greens with Bacon",
-        "description": "Delicious smoky collard greens with garlic, onion, and bacon.",
+        "name": "Braised Collard Greens",
+        "description": "",
         "serving": "3.08 oz",
         "serving_g": 87.3,
         "calories": 104.5,
@@ -15319,7 +14585,7 @@
         "tags": [],
         "pork": "yes",
         "zone": "Purple",
-        "id": "323836b3f0"
+        "id": "50bcfb9668"
        },
        {
         "name": "Locally Grown Long Grain Rice",
@@ -16102,6 +15368,25 @@
         "id": "f9812aa54f"
        },
        {
+        "name": "Sea Saltor Jalapeño Kettle Chips",
+        "description": "",
+        "serving": "2 oz",
+        "serving_g": 56.7,
+        "calories": 293.7,
+        "fat": 18.22,
+        "carbs": 30.37,
+        "sugar": 0.0,
+        "protein": 4.05,
+        "allergens": [],
+        "shared_fryer": false,
+        "tags": [
+         "halal",
+         "vegan"
+        ],
+        "zone": "Red",
+        "id": "f9ce66419c"
+       },
+       {
         "name": "Sea Salt Kettle Chips",
         "description": "",
         "serving": "2 oz",
@@ -16269,6 +15554,29 @@
         ],
         "zone": "Blue",
         "id": "b643728b5e"
+       },
+       {
+        "name": "Spiced Cauliflower Taco with Mango Habanero Slaw",
+        "description": "Fresh Cauliflower roasted with a spicy tomato sauce, served on a grilled flour tortilla with mango habanero salsa and chipotle aioli.",
+        "serving": "8.02 oz",
+        "serving_g": 227.4,
+        "calories": 330.31,
+        "fat": 22.92,
+        "carbs": 27.9,
+        "sugar": 6.07,
+        "protein": 4.73,
+        "allergens": [
+         "Soybean Oil",
+         "Vinegar",
+         "Wheat/Gluten"
+        ],
+        "shared_fryer": false,
+        "tags": [
+         "halal",
+         "vegan"
+        ],
+        "zone": "Blue",
+        "id": "ae226c1576"
        },
        {
         "name": "Spiced Cauliflower Taco with Mango Habanero Slaw",
@@ -16740,6 +16048,25 @@
         "id": "f9812aa54f"
        },
        {
+        "name": "Sea Saltor Jalapeño Kettle Chips",
+        "description": "",
+        "serving": "2 oz",
+        "serving_g": 56.7,
+        "calories": 293.7,
+        "fat": 18.22,
+        "carbs": 30.37,
+        "sugar": 0.0,
+        "protein": 4.05,
+        "allergens": [],
+        "shared_fryer": false,
+        "tags": [
+         "halal",
+         "vegan"
+        ],
+        "zone": "Red",
+        "id": "f9ce66419c"
+       },
+       {
         "name": "Sea Salt Kettle Chips",
         "description": "",
         "serving": "2 oz",
@@ -16886,6 +16213,28 @@
         ],
         "zone": "Blue",
         "id": "b643728b5e"
+       },
+       {
+        "name": "Sweet Potato Enchilada",
+        "description": "A delicious vegan Enchilada featuring sweet potatoes, yams & spinach, bursting with the flavors of the Southwest.",
+        "serving": "7.3 oz",
+        "serving_g": 207.0,
+        "calories": 234.99,
+        "fat": 10.18,
+        "carbs": 33.3,
+        "sugar": 3.27,
+        "protein": 4.55,
+        "allergens": [
+         "Tree Nuts",
+         "Vinegar"
+        ],
+        "shared_fryer": true,
+        "tags": [
+         "halal",
+         "vegan"
+        ],
+        "zone": "Blue",
+        "id": "2cb6782385"
        },
        {
         "name": "Sweet Potato Enchilada",
@@ -18165,6 +17514,31 @@
         "id": "2930b40cc5"
        },
        {
+        "name": "The \"New Yorker\" Burger Bar",
+        "description": "Inspired by the city that never sleeps, our New York Burger Bar brings together bold flavors and classic deli flair.",
+        "serving": "100 g",
+        "serving_g": 100.0,
+        "calories": 316.14,
+        "fat": 20.26,
+        "carbs": 26.14,
+        "sugar": 3.56,
+        "protein": 8.31,
+        "allergens": [
+         "Alcohol",
+         "Dairy",
+         "Egg",
+         "Soybean Oil",
+         "Vinegar",
+         "Wheat/Gluten"
+        ],
+        "shared_fryer": true,
+        "tags": [
+         "vegetarian"
+        ],
+        "zone": "Blue",
+        "id": "2930b40cc5"
+       },
+       {
         "name": "Salad Bar",
         "description": "Build your own delicious Salad from a variety of Greens, Toppings, & Dressings",
         "serving": "100 g",
@@ -18811,6 +18185,30 @@
         ],
         "zone": "Blue",
         "id": "b643728b5e"
+       },
+       {
+        "name": "Kung Pao Mushrooms",
+        "description": "Crispy breaded Mushrooms in a spicy Kung Pao sauce with chili peppers garnished with green onions served with sticky rice.",
+        "serving": "9.76 oz",
+        "serving_g": 276.7,
+        "calories": 555.9,
+        "fat": 25.26,
+        "carbs": 73.43,
+        "sugar": 6.45,
+        "protein": 8.36,
+        "allergens": [
+         "Sesame",
+         "Soy",
+         "Vinegar",
+         "Wheat/Gluten"
+        ],
+        "shared_fryer": true,
+        "tags": [
+         "halal",
+         "vegan"
+        ],
+        "zone": "Blue",
+        "id": "dc84d73f6c"
        },
        {
         "name": "Kung Pao Mushrooms",
@@ -19853,6 +19251,25 @@
         "id": "499f48aa56"
        },
        {
+        "name": "Sea Salt or Jalapeno Kettle Chips",
+        "description": "",
+        "serving": "2 oz",
+        "serving_g": 56.7,
+        "calories": 293.7,
+        "fat": 18.22,
+        "carbs": 30.37,
+        "sugar": 0.0,
+        "protein": 4.05,
+        "allergens": [],
+        "shared_fryer": false,
+        "tags": [
+         "halal",
+         "vegan"
+        ],
+        "zone": "Red",
+        "id": "76f36541b1"
+       },
+       {
         "name": "Dairy-Free Sour Cream",
         "description": "",
         "serving": "100 g",
@@ -20039,6 +19456,28 @@
         ],
         "zone": "Blue",
         "id": "b643728b5e"
+       },
+       {
+        "name": "Cacio e Pepe",
+        "description": "",
+        "serving": "6.5 oz",
+        "serving_g": 184.3,
+        "calories": 242.28,
+        "fat": 8.44,
+        "carbs": 35.58,
+        "sugar": 2.08,
+        "protein": 7.11,
+        "allergens": [
+         "Alcohol",
+         "Soy",
+         "Wheat/Gluten"
+        ],
+        "shared_fryer": false,
+        "tags": [
+         "vegan"
+        ],
+        "zone": "Blue",
+        "id": "dfbfba89ab"
        },
        {
         "name": "Cacio e Pepe",
@@ -20471,6 +19910,25 @@
         ],
         "zone": "Red",
         "id": "a6142c8da3"
+       },
+       {
+        "name": "Sea Salt or Jalapeno Kettle Chips",
+        "description": "",
+        "serving": "2 oz",
+        "serving_g": 56.7,
+        "calories": 293.7,
+        "fat": 18.22,
+        "carbs": 30.37,
+        "sugar": 0.0,
+        "protein": 4.05,
+        "allergens": [],
+        "shared_fryer": false,
+        "tags": [
+         "halal",
+         "vegan"
+        ],
+        "zone": "Red",
+        "id": "76f36541b1"
        },
        {
         "name": "Sea Salt Kettle Chips",
@@ -21780,6 +21238,27 @@
         "id": "6fe4da3266"
        },
        {
+        "name": "Spicy Chili Fries",
+        "description": "Deep fried shoestring fries topped with our house spicy chili, vegan cheese, and chives.",
+        "serving": "8.22 oz",
+        "serving_g": 233.0,
+        "calories": 316.37,
+        "fat": 7.36,
+        "carbs": 51.2,
+        "sugar": 0.96,
+        "protein": 2.77,
+        "allergens": [
+         "Soybean Oil"
+        ],
+        "shared_fryer": true,
+        "tags": [
+         "halal",
+         "vegan"
+        ],
+        "zone": "Blue",
+        "id": "6fe4da3266"
+       },
+       {
         "name": "Salad Bar",
         "description": "Build your own delicious Salad from a variety of Greens, Toppings, & Dressings",
         "serving": "100 g",
@@ -22306,6 +21785,30 @@
         ],
         "zone": "Blue",
         "id": "b643728b5e"
+       },
+       {
+        "name": "Potato Soyrizo Burrito",
+        "description": "A delicious burrito stuffed with Soyrizo/Tofu, Potatoes and Black Beans. Served with Cilantro and Vegan Sour Cream.",
+        "serving": "6.35 oz",
+        "serving_g": 180.0,
+        "calories": 440.36,
+        "fat": 32.55,
+        "carbs": 30.46,
+        "sugar": 1.6,
+        "protein": 11.32,
+        "allergens": [
+         "Soy",
+         "Soybean Oil",
+         "Vinegar",
+         "Wheat/Gluten"
+        ],
+        "shared_fryer": true,
+        "tags": [
+         "halal",
+         "vegan"
+        ],
+        "zone": "Blue",
+        "id": "37d7314992"
        },
        {
         "name": "Potato Soyrizo Burrito",
@@ -22979,25 +22482,6 @@
         "id": "b3ba732152"
        },
        {
-        "name": "Naked Smoothies!!!",
-        "description": "",
-        "serving": "100 g",
-        "serving_g": 100.0,
-        "calories": 60.0,
-        "fat": 0.11,
-        "carbs": 11.56,
-        "sugar": 8.44,
-        "protein": 0.0,
-        "allergens": [],
-        "shared_fryer": false,
-        "tags": [
-         "halal",
-         "vegan"
-        ],
-        "zone": "Pink",
-        "id": "feef789075"
-       },
-       {
         "name": "Raised Crumb Donut",
         "description": "",
         "serving": "2 oz",
@@ -23237,55 +22721,6 @@
         "id": "bd5e4187d0"
        },
        {
-        "name": "Grass-Fed Southwest Burger",
-        "description": "",
-        "serving": "9.4 oz",
-        "serving_g": 266.5,
-        "calories": 667.63,
-        "fat": 42.18,
-        "carbs": 34.62,
-        "sugar": 4.58,
-        "protein": 37.07,
-        "allergens": [
-         "Dairy",
-         "Sesame",
-         "Soybean Oil",
-         "Vinegar",
-         "Wheat/Gluten"
-        ],
-        "shared_fryer": false,
-        "tags": [
-         "halal"
-        ],
-        "zone": "Red",
-        "id": "f6e21e2cad"
-       },
-       {
-        "name": "Chipotle Black Bean Burger",
-        "description": "",
-        "serving": "7.67 oz",
-        "serving_g": 217.4,
-        "calories": 578.96,
-        "fat": 37.29,
-        "carbs": 51.66,
-        "sugar": 6.07,
-        "protein": 19.9,
-        "allergens": [
-         "Sesame",
-         "Soy",
-         "Soybean Oil",
-         "Vinegar",
-         "Wheat/Gluten"
-        ],
-        "shared_fryer": false,
-        "tags": [
-         "halal",
-         "vegan"
-        ],
-        "zone": "Red",
-        "id": "db6d69bb83"
-       },
-       {
         "name": "Shoestring Potatoes",
         "description": "Crispy thin-cut potato fries.",
         "serving": "4 oz",
@@ -23305,115 +22740,6 @@
         ],
         "zone": "Red",
         "id": "6e0f1222b6"
-       },
-       {
-        "name": "Jalapeño Poppers",
-        "description": "Deep fried Cream cheese filled jalapenos",
-        "serving": "5.71 oz",
-        "serving_g": 161.9,
-        "calories": 256.35,
-        "fat": 9.5,
-        "carbs": 36.94,
-        "sugar": 2.31,
-        "protein": 9.23,
-        "allergens": [
-         "Dairy",
-         "Wheat/Gluten"
-        ],
-        "shared_fryer": true,
-        "tags": [
-         "vegetarian"
-        ],
-        "zone": "Red",
-        "id": "704b7a9db9"
-       },
-       {
-        "name": "Fried Chicken Sandwich",
-        "description": "Crispy, fried chicken on a potato bun.",
-        "serving": "7.63 oz",
-        "serving_g": 216.3,
-        "calories": 585.05,
-        "fat": 29.05,
-        "carbs": 54.64,
-        "sugar": 6.32,
-        "protein": 27.41,
-        "allergens": [
-         "Soybean Oil",
-         "Wheat/Gluten"
-        ],
-        "shared_fryer": true,
-        "tags": [],
-        "zone": "Yellow",
-        "id": "77ebe7dd69"
-       },
-       {
-        "name": "Fried Tater Tots",
-        "description": "Crispy, deep fried tater tots",
-        "serving": "4 oz",
-        "serving_g": 113.4,
-        "calories": 312.64,
-        "fat": 23.48,
-        "carbs": 25.65,
-        "sugar": 0.0,
-        "protein": 2.7,
-        "allergens": [
-         "Soybean Oil"
-        ],
-        "shared_fryer": true,
-        "tags": [
-         "halal",
-         "vegan"
-        ],
-        "zone": "Yellow",
-        "id": "080a210058"
-       },
-       {
-        "name": "Black Bean Quesadilla",
-        "description": "Tortilla grilled with vegan cheese, vegetables, black beans and topped with guacamole and vegan crema",
-        "serving": "14.5 oz",
-        "serving_g": 411.1,
-        "calories": 694.25,
-        "fat": 37.04,
-        "carbs": 82.05,
-        "sugar": 4.28,
-        "protein": 15.7,
-        "allergens": [
-         "Soy",
-         "Soybean Oil",
-         "Wheat/Gluten"
-        ],
-        "shared_fryer": false,
-        "tags": [
-         "halal",
-         "vegan"
-        ],
-        "zone": "Yellow",
-        "id": "499f48aa56"
-       },
-       {
-        "name": "Tortellini with Creamy Marinara",
-        "description": "Colorful cheese tortellini mixed with creamy house made marinara and topped with parmesan cheese",
-        "serving": "10.81 oz",
-        "serving_g": 306.5,
-        "calories": 507.56,
-        "fat": 24.73,
-        "carbs": 51.61,
-        "sugar": 6.86,
-        "protein": 15.91,
-        "allergens": [
-         "Dairy",
-         "Egg",
-         "Soybean Oil",
-         "Vinegar",
-         "Wheat/Gluten"
-        ],
-        "shared_fryer": false,
-        "tags": [
-         "halal",
-         "vegetarian"
-        ],
-        "zone": "Blue",
-        "id": "17668faee5"
        },
        {
         "name": "Pepperoni & Cheese Pizzas",
