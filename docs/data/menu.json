@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T20:16-08:00",
+ "generated_at": "2026-12-08T08:33-08:00",
  "week_of": "2026-12-06",
  "source": "UC Davis Student Housing and Dining Services online menus",
  "pork_checked": true,
@@ -2263,8 +2263,8 @@
      "meals": {
       "breakfast": [
        {
-        "name": "Chicken Fried Steak and Biscuit",
-        "description": "Crispy chicken-fried beef steak over a biscuit, topped with our house-made pork gravy",
+        "name": "Chicken Fried Steak || Pork Sausage Gravy",
+        "description": "Crispy chicken-fried beef steak , topped with our house-made pork gravy",
         "serving": "10.75 oz",
         "serving_g": 304.8,
         "calories": 708.16,
@@ -2281,7 +2281,7 @@
         "tags": [],
         "pork": "yes",
         "zone": "Red",
-        "id": "678dc8d009"
+        "id": "8a21ab36c0"
        },
        {
         "name": "Scrambled Egg",
@@ -2600,7 +2600,7 @@
         "id": "30e14d7199"
        },
        {
-        "name": "Acai Smoothie",
+        "name": "Acai Smoothie Bar",
         "description": "Acai sorbet blended with bananas, mango and blueberries.",
         "serving": "3.99 oz",
         "serving_g": 113.1,
@@ -2616,7 +2616,7 @@
          "vegan"
         ],
         "zone": "Green",
-        "id": "374991f036"
+        "id": "1640805c3c"
        },
        {
         "name": "Breakfast Breads",
@@ -2939,7 +2939,103 @@
         "id": "3520b254ac"
        },
        {
-        "name": "Chicken Tikka Masala Samosas with Chutney",
+        "name": "Ravioli with Roasted Aggie-Grown Tomato Sauce",
+        "description": "Cheese Ravioli topped with our House Roasted Tomato Sauce featuring Aggie-Grown Tomatoes, Garlic, and fresh Basil.",
+        "serving": "9.36 oz",
+        "serving_g": 265.4,
+        "calories": 501.81,
+        "fat": 23.62,
+        "carbs": 62.44,
+        "sugar": 7.85,
+        "protein": 15.47,
+        "allergens": [
+         "Alcohol",
+         "Dairy",
+         "Egg",
+         "Vinegar",
+         "Wheat/Gluten"
+        ],
+        "shared_fryer": false,
+        "tags": [
+         "vegetarian"
+        ],
+        "zone": "Yellow",
+        "id": "3520b254ac"
+       },
+       {
+        "name": "Garlic Breadsticks",
+        "description": "",
+        "serving": "1.56 oz",
+        "serving_g": 44.2,
+        "calories": 110.56,
+        "fat": 0.92,
+        "carbs": 23.03,
+        "sugar": 0.0,
+        "protein": 3.68,
+        "allergens": [
+         "Dairy",
+         "Sesame",
+         "Soybean Oil",
+         "Wheat/Gluten"
+        ],
+        "shared_fryer": false,
+        "tags": [
+         "halal",
+         "vegan"
+        ],
+        "zone": "Yellow",
+        "id": "72c021d78d"
+       },
+       {
+        "name": "Ravioli with Roasted Aggie-Grown Tomato Sauce",
+        "description": "Cheese Ravioli topped with our House Roasted Tomato Sauce featuring Aggie-Grown Tomatoes, Garlic, and fresh Basil.",
+        "serving": "9.36 oz",
+        "serving_g": 265.4,
+        "calories": 501.81,
+        "fat": 23.62,
+        "carbs": 62.44,
+        "sugar": 7.85,
+        "protein": 15.47,
+        "allergens": [
+         "Alcohol",
+         "Dairy",
+         "Egg",
+         "Vinegar",
+         "Wheat/Gluten"
+        ],
+        "shared_fryer": false,
+        "tags": [
+         "vegetarian"
+        ],
+        "zone": "Yellow",
+        "id": "3520b254ac"
+       },
+       {
+        "name": "Garlic Breadsticks",
+        "description": "",
+        "serving": "1.56 oz",
+        "serving_g": 44.2,
+        "calories": 110.56,
+        "fat": 0.92,
+        "carbs": 23.03,
+        "sugar": 0.0,
+        "protein": 3.68,
+        "allergens": [
+         "Dairy",
+         "Sesame",
+         "Soybean Oil",
+         "Wheat/Gluten"
+        ],
+        "shared_fryer": false,
+        "tags": [
+         "halal",
+         "vegan"
+        ],
+        "zone": "Yellow",
+        "id": "72c021d78d"
+       },
+       {
+        "name": "<<<<Chicken Tikka Masala Samosas with Chutney",
         "description": "",
         "serving": "9.18 oz",
         "serving_g": 260.2,
@@ -2956,10 +3052,10 @@
         "shared_fryer": false,
         "tags": [],
         "zone": "Yellow",
-        "id": "c98daea11c"
+        "id": "e38ee1c0a2"
        },
        {
-        "name": "Indian Samosa with Chutney",
+        "name": "Indian Samosa with Chutney >>>",
         "description": "The Samosa is India`s favorite snack. Vegetable Samosas are delicious pastries stuffed with well-seasoned potatoes, peas and herbs",
         "serving": "9.12 oz",
         "serving_g": 258.5,
@@ -2978,10 +3074,10 @@
          "vegan"
         ],
         "zone": "Yellow",
-        "id": "af270c6c86"
+        "id": "50e63ac8cf"
        },
        {
-        "name": "Build Your Own Grass-Fed Burger",
+        "name": "Grass-Fed Burger Bar",
         "description": "Choice of beef or vegan patties with toppings of your choice on a sesame or brioche bun, and a variety of toppings!",
         "serving": "100 g",
         "serving_g": 100.0,
@@ -3002,9 +3098,9 @@
         ],
         "shared_fryer": false,
         "tags": [],
-        "pork": "options",
+        "pork": "yes",
         "zone": "Blue",
-        "id": "95ffa1dd8a"
+        "id": "0a3b056deb"
        },
        {
         "name": "Burger Bar",
@@ -3192,7 +3288,7 @@
         "id": "f4d331ebeb"
        },
        {
-        "name": "Garlic Chicken Risotto with Saffron Cream",
+        "name": "Garlic Chicken Breast",
         "description": "",
         "serving": "8.65 oz",
         "serving_g": 245.2,
@@ -3208,10 +3304,10 @@
         "shared_fryer": false,
         "tags": [],
         "zone": "Purple",
-        "id": "e0a10faec0"
+        "id": "b46e9a3c9b"
        },
        {
-        "name": "Charred Carrots",
+        "name": "Roasted Vegetable bar",
         "description": "",
         "serving": "3.08 oz",
         "serving_g": 87.3,
@@ -3227,7 +3323,26 @@
          "vegan"
         ],
         "zone": "Purple",
-        "id": "db3514a99e"
+        "id": "acbf5caf3d"
+       },
+       {
+        "name": "Cilantro Rice",
+        "description": "Long grain rice toasted with cilantro and other spices",
+        "serving": "2 oz",
+        "serving_g": 56.7,
+        "calories": 96.63,
+        "fat": 2.48,
+        "carbs": 16.8,
+        "sugar": 0.26,
+        "protein": 1.54,
+        "allergens": [],
+        "shared_fryer": false,
+        "tags": [
+         "halal",
+         "vegan"
+        ],
+        "zone": "Purple",
+        "id": "3436c30f5c"
        },
        {
         "name": "New York Cheesecake Bar",
@@ -10548,23 +10663,22 @@
         "id": "04d2963152"
        },
        {
-        "name": "Birria Tacos",
-        "description": "Mexican Style street tacos featuring Beef cooked in a rich and spicy broth.",
-        "serving": "11.75 oz",
-        "serving_g": 333.1,
-        "calories": 546.86,
-        "fat": 25.45,
-        "carbs": 54.9,
-        "sugar": 2.86,
-        "protein": 24.08,
+        "name": "Tinga de Pollo",
+        "description": "",
+        "serving": "100 g",
+        "serving_g": 100.0,
+        "calories": 120.0,
+        "fat": 5.0,
+        "carbs": 5.0,
+        "sugar": 2.0,
+        "protein": 16.0,
         "allergens": [
-         "Dairy",
          "Vinegar"
         ],
         "shared_fryer": false,
         "tags": [],
         "zone": "Blue",
-        "id": "178c848ce4"
+        "id": "c2107f0903"
        },
        {
         "name": "Chips & Salsa",
@@ -10891,8 +11005,8 @@
         "id": "1cf085debf"
        },
        {
-        "name": "Roasted Broccoli",
-        "description": "Broccoli lightly seasoned and roasted",
+        "name": "Roasted Brussell Sprouts",
+        "description": "",
         "serving": "3.2 oz",
         "serving_g": 90.7,
         "calories": 66.58,
@@ -10907,7 +11021,7 @@
          "vegan"
         ],
         "zone": "Purple",
-        "id": "5df2a5c25b"
+        "id": "97c4df27ac"
        },
        {
         "name": "Locally Grown Long Grain Rice",
@@ -11236,7 +11350,7 @@
         "id": "387348da64"
        },
        {
-        "name": "Scrambled Egg",
+        "name": "Scrambled Egg || Sticky Rice",
         "description": "Softly scrambled cage-free eggs.",
         "serving": "3.05 oz",
         "serving_g": 86.5,
@@ -11254,7 +11368,7 @@
          "vegetarian"
         ],
         "zone": "Blue",
-        "id": "dbfa26ad02"
+        "id": "4c08fd237c"
        },
        {
         "name": "Chicken Apple Breakfast Sausage",
@@ -11292,6 +11406,31 @@
         ],
         "zone": "Blue",
         "id": "db95292669"
+       },
+       {
+        "name": "Pancake Bar",
+        "description": "",
+        "serving": "100 g",
+        "serving_g": 100.0,
+        "calories": 247.56,
+        "fat": 3.41,
+        "carbs": 56.33,
+        "sugar": 38.05,
+        "protein": 0.56,
+        "allergens": [
+         "Dairy",
+         "Egg",
+         "Soy Lecithin",
+         "Soybean Oil",
+         "Wheat/Gluten"
+        ],
+        "shared_fryer": false,
+        "tags": [
+         "halal",
+         "vegetarian"
+        ],
+        "zone": "Blue",
+        "id": "387348da64"
        },
        {
         "name": "Mexican Chocolate Chia Pudding",
@@ -19404,18 +19543,17 @@
         "id": "f6e21e2cad"
        },
        {
-        "name": "Chipotle Black Bean Burger",
-        "description": "",
-        "serving": "7.67 oz",
-        "serving_g": 217.4,
-        "calories": 578.96,
-        "fat": 37.29,
-        "carbs": 51.66,
-        "sugar": 6.07,
-        "protein": 19.9,
+        "name": "Beyond Burger",
+        "description": "Plant-based \"Beyond Meat\" sliders with vegan mayo, lettuce, tomato and onion.",
+        "serving": "6.51 oz",
+        "serving_g": 184.6,
+        "calories": 533.53,
+        "fat": 35.31,
+        "carbs": 30.64,
+        "sugar": 2.93,
+        "protein": 24.82,
         "allergens": [
          "Sesame",
-         "Soy",
          "Soybean Oil",
          "Vinegar",
          "Wheat/Gluten"
@@ -19426,7 +19564,7 @@
          "vegan"
         ],
         "zone": "Red",
-        "id": "db6d69bb83"
+        "id": "f9812aa54f"
        },
        {
         "name": "Shoestring Potatoes",
@@ -26215,7 +26353,7 @@
         "id": "4c55a420d9"
        },
        {
-        "name": "Bánh Mì Trá»©ng á»p la",
+        "name": "Banh Mi Trung op la",
         "description": "A Vietnamese sandwich, made with a crispy, airy Baguette filled with Egg*, Bacon, Pickled Vegetables, and Fresh Herbs. *Consuming raw or undercooked meats, poultry, seafood, shellfish, or eggs may increase your risk of foodborne illness, especially if you have certain medical conditions.",
         "serving": "9.84 oz",
         "serving_g": 279.0,
@@ -26237,7 +26375,7 @@
         "tags": [],
         "pork": "yes",
         "zone": "Red",
-        "id": "985bafaf05"
+        "id": "99fa729857"
        },
        {
         "name": "Fresh Organic Fruit Salad",
@@ -26279,7 +26417,7 @@
        },
        {
         "name": "Katsudon",
-        "description": "",
+        "description": "Japanese Pork Cutlet, Egg and Rice Bowl",
         "serving": "100 g",
         "serving_g": 100.0,
         "calories": 113.45,
@@ -26326,20 +26464,18 @@
         "id": "5064e8035e"
        },
        {
-        "name": "Small Plain Croissant",
+        "name": "Apricot Danish Stick",
         "description": "",
-        "serving": "1.8 oz",
-        "serving_g": 51.0,
-        "calories": 200.03,
-        "fat": 13.01,
-        "carbs": 20.01,
-        "sugar": 2.0,
-        "protein": 4.0,
+        "serving": "1.87 oz",
+        "serving_g": 53.0,
+        "calories": 150.03,
+        "fat": 4.5,
+        "carbs": 25.01,
+        "sugar": 8.0,
+        "protein": 3.0,
         "allergens": [
          "Dairy",
-         "Egg",
          "Soy",
-         "Soy Lecithin",
          "Soybean Oil",
          "Wheat/Gluten"
         ],
@@ -26349,7 +26485,7 @@
          "vegetarian"
         ],
         "zone": "Green",
-        "id": "e0375ddc1b"
+        "id": "c4aa42de08"
        }
       ],
       "lunch": [
